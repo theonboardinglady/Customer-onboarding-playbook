@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" role="img" aria-labelledby="title description">
+  <title id="title">Practitioner-led customer onboarding methodology</title>
+  <desc id="description">Seven phases from Understand through Transition. Forward arrows show the usual progression. A return arrow shows that feedback can take the team back to an earlier phase. Continuous reassessment runs throughout, and customer relationships support all seven phases.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#183D3B"/>
+    </marker>
+  </defs>
+  <rect width="520" height="560" rx="16" fill="#F4EBDD"/>
+  <g fill="#B7C9B5">
+    <rect x="35" y="23" width="285" height="41" rx="8"/>
+    <rect x="35" y="82" width="285" height="41" rx="8"/>
+    <rect x="35" y="141" width="285" height="41" rx="8"/>
+    <rect x="35" y="200" width="285" height="41" rx="8"/>
+    <rect x="35" y="259" width="285" height="41" rx="8"/>
+    <rect x="35" y="318" width="285" height="41" rx="8"/>
+    <rect x="35" y="377" width="285" height="41" rx="8"/>
+  </g>
+  <g fill="none" stroke="#183D3B" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M177 64 V81"/>
+    <path d="M177 123 V140"/>
+    <path d="M177 182 V199"/>
+    <path d="M177 241 V258"/>
+    <path d="M177 300 V317"/>
+    <path d="M177 359 V376"/>
+    <path d="M321 398 H419 V44 H322"/>
+  </g>
+  <rect x="345" y="187" width="148" height="74" rx="10" fill="#C88A52"/>
+  <rect x="24" y="443" width="472" height="42" rx="8" fill="#B7C9B5"/>
+  <rect x="24" y="495" width="472" height="42" rx="8" fill="#183D3B"/>
+  <g font-family="system-ui, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#303030">
+    <text x="177" y="51">1. Understand</text>
+    <text x="177" y="110">2. Design</text>
+    <text x="177" y="169">3. Enable</text>
+    <text x="177" y="228">4. Sustain</text>
+    <text x="177" y="287">5. Realign</text>
+    <text x="177" y="346">6. Empower</text>
+    <text x="177" y="405">7. Transition</text>
+    <text x="419" y="217" font-size="17">Revisit a phase</text>
+    <text x="419" y="242" font-size="17">when needed</text>
+    <text x="260" y="472">Continuous reassessment across all phases</text>
+    <text x="260" y="524" fill="#F4EBDD">Foundation: customer relationships</text>
+  </g>
+</svg>
