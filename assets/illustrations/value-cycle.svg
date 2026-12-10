@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 468" role="img" aria-labelledby="title description">
+  <title id="title">The iterative VALUE framework</title>
+  <desc id="description">Validate needs, Align outcomes, Lead with value, Unlock confidence and Evaluate experience. Feedback can prompt a return to any earlier stage. The return arrow shows one possible loop back to Validate needs.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#183D3B"/>
+    </marker>
+  </defs>
+  <rect width="480" height="468" rx="16" fill="#F4EBDD"/>
+  <g text-anchor="middle" font-family="system-ui, sans-serif">
+    <path d="M 212 72 V 90" fill="none" stroke="#183D3B" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M 212 140 V 158" fill="none" stroke="#183D3B" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M 212 208 V 226" fill="none" stroke="#183D3B" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M 212 276 V 294" fill="none" stroke="#183D3B" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M 362 319 H 414 V 47 H 364" fill="none" stroke="#183D3B" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="62" y="22" width="300" height="50" rx="12" fill="#183D3B"/>
+<text x="212" y="53" fill="#F4EBDD" font-size="22" font-weight="700">Validate needs</text>
+    <rect x="62" y="90" width="300" height="50" rx="12" fill="#B7C9B5"/>
+<text x="212" y="121" fill="#303030" font-size="22" font-weight="700">Align outcomes</text>
+    <rect x="62" y="158" width="300" height="50" rx="12" fill="#B7C9B5"/>
+<text x="212" y="189" fill="#303030" font-size="22" font-weight="700">Lead with value</text>
+    <rect x="62" y="226" width="300" height="50" rx="12" fill="#B7C9B5"/>
+<text x="212" y="257" fill="#303030" font-size="22" font-weight="700">Unlock confidence</text>
+    <rect x="62" y="294" width="300" height="50" rx="12" fill="#183D3B"/>
+<text x="212" y="325" fill="#F4EBDD" font-size="22" font-weight="700">Evaluate experience</text>
+    <rect x="60" y="377" width="360" height="68" rx="12" fill="#C88A52"/>
+<text x="240" y="404" fill="#303030" font-size="22" font-weight="700">Use feedback</text><text x="240" y="430" fill="#303030" font-size="17" font-weight="400">Revisit any earlier stage when needed.</text>
+  </g>
+</svg>
