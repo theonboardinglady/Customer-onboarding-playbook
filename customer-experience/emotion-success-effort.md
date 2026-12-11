@@ -1,6 +1,6 @@
 # Emotion, success and effort in onboarding
 
-Emotion, success and effort are established dimensions of customer experience. I apply them here to individual onboarding milestones. The assessment template is my proposed way to capture what happened and choose what to improve. Source attribution for the three dimensions remains outstanding.
+Bruce Temkin’s [*2018 Temkin Experience Ratings, U.S.* (Figure 1)](https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2018/03/XMI_TemkinExperienceRatings-US-2018.pdf?ty=mktocd-thank-you#page=6) uses success, effort and emotion to assess customer experience. I apply those dimensions to individual onboarding milestones. The template below is my proposed way to record what happened and decide what to improve.
 
 ![A milestone review brings together how the customer felt, what they achieved and what it took.](../assets/illustrations/emotion-success-effort.svg)
 
